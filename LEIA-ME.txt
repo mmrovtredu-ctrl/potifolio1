@@ -1,0 +1,35 @@
+PORTFÓLIO — Carlos Eduardo (Desenvolvedor Full-Stack)
+=====================================================
+
+ESTRUTURA
+  index.html          → estrutura do portfólio
+  css/style.css       → visual dark + azul, efeitos 3D/LED, responsivo
+  js/main.js          → menu, tilt 3D, preview ao vivo (iframe) + modal
+  js/animations.js    → animações de título (anime.js)
+  img/carlos.jpg      → sua foto (SUBSTITUA por uma foto real, de pé/retrato)
+
+COMO FUNCIONAM OS PREVIEWS
+  Cada projeto mostra o SITE REAL ao vivo dentro do card (iframe), que é
+  carregado só quando aparece na tela (para ficar leve). Ao clicar em
+  "Ampliar", abre um modal em tela cheia e interativo; "Ver ao vivo" abre
+  o site em uma nova aba.
+  Como fundo/reserva, cada card também tenta carregar um screenshot do site
+  (serviço mshots). Se algum site bloquear o preview em iframe, ainda
+  aparece o screenshot. Tudo isso precisa de internet para exibir.
+
+PROJETOS INCLUÍDOS (11)
+  Paparico, Pedro Tom, FC Ecoturismo, Projeto Demo, Afiliado, Hogar,
+  Menu Casa, Automação Breno, Casava, Financeiro e Jeitinho de Lara.
+  Os nomes e as tags são editáveis no index.html (procure por "class=proj").
+
+O QUE AJUSTAR
+  1. FOTO → troque img/carlos.jpg (mesmo nome). Ideal retrato (ex.: 900x1200).
+  2. CONTATO → na seção "Contato" e no rodapé:
+     - WhatsApp: troque o número em  https://wa.me/5599999999999
+     - GitHub: o link está como "#", coloque seu perfil.
+     - Instagram e e-mail já estão preenchidos (eduardo_devjr / e-mail).
+  3. NOMES/TAGS dos projetos: edite direto no index.html se quiser.
+
+HOSPEDAR
+  Suba a pasta inteira (Vercel, Netlify, etc.). Depois de atualizar,
+  dê "hard refresh" (Ctrl+Shift+R). Funciona em celular e computador.

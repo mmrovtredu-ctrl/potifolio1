@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carlos Eduardo — Desenvolvedor Full-Stack | Portfólio</title>
+  <meta name="description" content="Portfólio de Carlos Eduardo, desenvolvedor full-stack. Sites, lojas online e sistemas — do design ao deploy. Veja os projetos ao vivo." />
+  <meta name="theme-color" content="#070b16" />
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Orbitron:wght@600;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div class="bg-fx" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="scanline"></div>
+  </div>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#topo" class="brand" aria-label="Carlos Eduardo - início">
+        <span class="brand__mark">&lt;/&gt;</span>
+        <span class="brand__text">CARLOS<span class="brand__accent">.</span>DEV</span>
+      </a>
+      <nav class="nav__links" id="navLinks">
+        <a href="#projetos">Projetos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+        <a href="#contato" class="btn btn--sm btn--primary nav__cta">Fale comigo</a>
+      </nav>
+      <button class="nav__toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="topo">
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <span class="pill reveal"><span class="pill__dot"></span> Disponível para novos projetos</span>
+          <h1 class="hero__title">Carlos Eduardo</h1>
+          <p class="hero__role reveal">Desenvolvedor <span>Full-Stack</span></p>
+          <p class="hero__sub reveal">
+            Crio <strong>sites, lojas online e sistemas</strong> do zero — do design
+            ao deploy. Transformo ideias em produtos rápidos, bonitos e que vendem.
+          </p>
+          <div class="hero__cta reveal">
+            <a href="#projetos" class="btn btn--primary btn--lg">Ver projetos<span class="btn__glow"></span></a>
+            <a href="#contato" class="btn btn--ghost btn--lg">Fale comigo</a>
+          </div>
+          <ul class="hero__proof reveal">
+            <li><b>11</b> projetos no ar</li>
+            <li><b>+5</b> anos de código</li>
+            <li><b>100%</b> responsivos</li>
+          </ul>
+        </div>
+
+        <div class="hero__photo reveal">
+          <div class="photo-card tilt" data-tilt>
+            <div class="photo-card__glow"></div>
+            <img src="img/carlos.jpg" alt="Foto de Carlos Eduardo" />
+            <div class="photo-card__badge"><span class="pdot pg"></span> Full-Stack Dev</div>
+          </div>
+          <div class="chip chip--a">&lt;/&gt; React</div>
+          <div class="chip chip--b">Next.js</div>
+        </div>
+      </div>
+      <a href="#projetos" class="scroll-hint" aria-hidden="true"><span></span></a>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track" id="marqueeTrack">
+        <div class="marquee__group">
+          <span>REACT</span><i>◇</i><span>NEXT.JS</span><i>◇</i><span>NODE</span><i>◇</i><span>HTML</span><i>◇</i><span>CSS</span><i>◇</i><span>JAVASCRIPT</span><i>◇</i><span>WORDPRESS</span><i>◇</i><span>UI / UX</span><i>◇</i>
+          <span>REACT</span><i>◇</i><span>NEXT.JS</span><i>◇</i><span>NODE</span><i>◇</i><span>HTML</span><i>◇</i><span>CSS</span><i>◇</i><span>JAVASCRIPT</span><i>◇</i><span>WORDPRESS</span><i>◇</i><span>UI / UX</span><i>◇</i>
+        </div>
+        <div class="marquee__group">
+          <span>REACT</span><i>◇</i><span>NEXT.JS</span><i>◇</i><span>NODE</span><i>◇</i><span>HTML</span><i>◇</i><span>CSS</span><i>◇</i><span>JAVASCRIPT</span><i>◇</i><span>WORDPRESS</span><i>◇</i><span>UI / UX</span><i>◇</i>
+          <span>REACT</span><i>◇</i><span>NEXT.JS</span><i>◇</i><span>NODE</span><i>◇</i><span>HTML</span><i>◇</i><span>CSS</span><i>◇</i><span>JAVASCRIPT</span><i>◇</i><span>WORDPRESS</span><i>◇</i><span>UI / UX</span><i>◇</i>
+        </div>
+      </div>
+    </div>
+
+    <!-- PROJETOS -->
+    <section class="section" id="projetos">
+      <div class="container">
+        <div class="sec-head reveal">
+          <span class="eyebrow">Portfólio</span>
+          <h2 class="sec-title" data-chars>Projetos no ar</h2>
+          <p class="sec-desc">Previews ao vivo — passe o mouse, clique em “Ampliar” para
+             ver interativo em tela cheia ou abra cada um em nova aba.</p>
+        </div>
+        <div class="projects">
+        <article class="proj reveal">
+          <div class="proj__card tilt" data-tilt>
+            <div class="proj__frame">
+              <div class="proj__bar">
+                <span class="pdot pr"></span><span class="pdot py"></span><span class="pdot pg"></span>
+                <span class="proj__url">paparico.vercel.app</span>
+              </div>
+              <div class="proj__viewport" style="background-image:url('https://s.wordpress.com/mshots/v1/https%3A%2F%2Fpaparico.vercel.app?w=1280&h=800')">
+                <iframe class="proj__iframe" data-src="https://paparico.vercel.app" title="Preview de Paparico" tabindex="-1" scrolling="no" loading="lazy"></iframe>
+                <button class="proj__zoom" data-live="https://paparico.vercel.app" data-name="Paparico" aria-label="Ampliar Paparico">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="proj__info">
+              <h3>Paparico</h3>
+              <div class="proj__tags"><span>Site</span><span>Institucional</span></div>
+              <div class="proj__links">
+                <a href="https://paparico.vercel.app" target="_blank" rel="noopener" class="btn btn--sm btn--primary">Ver ao vivo
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                </a>
+                <button class="btn btn--sm btn--ghost proj__zoom2" data-live="https://paparico.vercel.app" data-name="Paparico">Ampliar</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="proj reveal">
+          <div class="proj__card tilt" data-tilt>
+            <div class="proj__frame">
+              <div class="proj__bar">
+                <span class="pdot pr"></span><span class="pdot py"></span><span class="pdot pg"></span>
+                <span class="proj__url">predrotom.vercel.app</span>
+              </div>
+              <div class="proj__viewport" style="background-image:url('https://s.wordpress.com/mshots/v1/https%3A%2F%2Fpredrotom.vercel.app?w=1280&h=800')">
+                <iframe class="proj__iframe" data-src="https://predrotom.vercel.app" title="Preview de Pedro Tom" tabindex="-1" scrolling="no" loading="lazy"></iframe>
+                <button class="proj__zoom" data-live="https://predrotom.vercel.app" data-name="Pedro Tom" aria-label="Ampliar Pedro Tom">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="proj__info">
+              <h3>Pedro Tom</h3>
+              <div class="proj__tags"><span>Portfólio</span><span>Pessoal</span></div>
+              <div class="proj__links">
+                <a href="https://predrotom.vercel.app" target="_blank" rel="noopener" class="btn btn--sm btn--primary">Ver ao vivo
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                </a>
+                <button class="btn btn--sm btn--ghost proj__zoom2" data-live="https://predrotom.vercel.app" data-name="Pedro Tom">Ampliar</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="proj reveal">
+          <div class="proj__card tilt" data-tilt>
+            <div class="proj__frame">
+              <div class="proj__bar">
+                <span class="pdot pr"></span><span class="pdot py"></span><span class="pdot pg"></span>
+                <span class="proj__url">fcecoturismo.vercel.app</span>
+              </div>
+              <div class="proj__viewport" style="background-image:url('https://s.wordpress.com/mshots/v1/https%3A%2F%2Ffcecoturismo.vercel.app?w=1280&h=800')">
+                <iframe class="proj__iframe" data-src="https://fcecoturismo.vercel.app" title="Preview de FC Ecoturismo" tabindex="-1" scrolling="no" loading="lazy"></iframe>
+                <button class="proj__zoom" data-live="https://fcecoturismo.vercel.app" data-name="FC Ecoturismo" aria-label="Ampliar FC Ecoturismo">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="proj__info">
+              <h3>FC Ecoturismo</h3>
+              <div class="proj__tags"><span>Turismo</span><span>Landing</span></div>
+              <div class="proj__links">
+                <a href="https://fcecoturismo.vercel.app" target="_blank" rel="noopener" class="btn btn--sm btn--primary">Ver ao vivo
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                </a>
+                <button class="btn btn--sm btn--ghost proj__zoom2" data-live="https://fcecoturismo.vercel.app" data-name="FC Ecoturismo">Ampliar</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="proj reveal">
+          <div class="proj__card tilt" data-tilt>
+            <div class="proj__frame">
+              <div class="proj__bar">
+                <span class="pdot pr"></span><span class="pdot py"></span><span class="pdot pg"></span>
+                <span class="proj__url">teste-2-ashy.vercel.app</span>
+              </div>
+              <div class="proj__viewport" style="background-image:url('https://s.wordpress.com/mshots/v1/https%3A%2F%2Fteste-2-ashy.vercel.app?w=1280&h=800')">
+                <iframe class="proj__iframe" data-src="https://teste-2-ashy.vercel.app" title="Preview de Projeto Demo" tabindex="-1" scrolling="no" loading="lazy"></iframe>
+                <button class="proj__zoom" data-live="https://teste-2-ashy.vercel.app" data-name="Projeto Demo" aria-label="Ampliar Projeto Demo">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="proj__info">
+              <h3>Projeto Demo</h3>
+              <div class="proj__tags"><span>Landing Page</span><span>UI</span></div>
+              <div class="proj__links">
+                <a href="https://teste-2-ashy.vercel.app" target="_blank" rel="noopener" class="btn btn--sm btn--primary">Ver ao vivo
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                </a>
+                <button class="btn btn--sm btn--ghost proj__zoom2" data-live="https://teste-2-ashy.vercel.app" data-name="Projeto Demo">Ampliar</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="proj reveal">
+          <div class="proj__card tilt" data-tilt>
+            <div class="proj__frame">
+              <div class="proj__bar">
+                <span class="pdot pr"></span><span class="pdot py"></span><span class="pdot pg"></span>
+                <span class="proj__url">afiliado-nine.vercel.app</span>
+              </div>
+              <div class="proj__viewport" style="background-image:url('https://s.wordpress.com/mshots/v1/https%3A%2F%2Fafiliado-nine.vercel.app?w=1280&h=800')">
+                <iframe class="proj__iframe" data-src="https://afiliado-nine.vercel.app" title="Preview de Afiliado" tabindex="-1" scrolling="no" loading="lazy"></iframe>
+                <button class="proj__zoom" data-live="https://afiliado-nine.vercel.app" data-name="Afiliado" aria-label="Ampliar Afiliado">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="proj__info">
+              <h3>Afiliado</h3>
+              <div class="proj__tags"><span>Marketing</span><span>Afiliados</span></div>
+              <div class="proj__links">
+                <a href="https://afiliado-nine.vercel.app" target="_blank" rel="noopener" class="btn btn--sm btn--primary">Ver ao vivo
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                </a>
+                <button class="btn btn--sm btn--ghost proj__zoom2" data-live="https://afiliado-nine.vercel.app" data-name="Afiliado">Ampliar</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="proj reveal">
+          <div class="proj__card tilt" data-tilt>
+            <div class="proj__frame">
+              <div class="proj__bar">
+                <span class="pdot pr"></span><span class="pdot py"></span><span class="pdot pg"></span>
+                <span class="proj__url">hogar1.vercel.app</span>
+              </div>
+              <div class="proj__viewport" style="background-image:url('https://s.wordpress.com/mshots/v1/https%3A%2F%2Fhogar1.vercel.app?w=1280&h=800')">
+                <iframe class="proj__iframe" data-src="https://hogar1.vercel.app" title="Preview de Hogar" tabindex="-1" scrolling="no" loading="lazy"></iframe>
+                <button class="proj__zoom" data-live="https://hogar1.vercel.app" data-name="Hogar" aria-label="Ampliar Hogar">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="proj__info">
+              <h3>Hogar</h3>
+              <div class="proj__tags"><span>Loja</span><span>E-commerce</span></div>
+              <div class="proj__links">
+                <a href="https://hogar1.vercel.app" target="_blank" rel="noopener" class="btn btn--sm btn--primary">Ver ao vivo
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                </a>
+                <button class="btn btn--sm btn--ghost proj__zoom2" data-live="https://hogar1.vercel.app" data-name="Hogar">Ampliar</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="proj reveal">
+          <div class="proj__card tilt" data-tilt>
+            <div class="proj__frame">
+              <div class="proj__bar">
+                <span class="pdot pr"></span><span class="pdot py"></span><span class="pdot pg"></span>
+                <span class="proj__url">menucasa.vercel.app</span>
+              </div>
+              <div class="proj__viewport" style="background-image:url('https://s.wordpress.com/mshots/v1/https%3A%2F%2Fmenucasa.vercel.app?w=1280&h=800')">
+                <iframe class="proj__iframe" data-src="https://menucasa.vercel.app" title="Preview de Menu Casa" tabindex="-1" scrolling="no" loading="lazy"></iframe>
+                <button class="proj__zoom" data-live="https://menucasa.vercel.app" data-name="Menu Casa" aria-label="Ampliar Menu Casa">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="proj__info">
+              <h3>Menu Casa</h3>
+              <div class="proj__tags"><span>Cardápio Digital</span><span>Restaurante</span></div>
+              <div class="proj__links">
+                <a href="https://menucasa.vercel.app" target="_blank" rel="noopener" class="btn btn--sm btn--primary">Ver ao vivo
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                </a>
+                <button class="btn btn--sm btn--ghost proj__zoom2" data-live="https://menucasa.vercel.app" data-name="Menu Casa">Ampliar</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="proj reveal">
+          <div class="proj__card tilt" data-tilt>
+            <div class="proj__frame">
+              <div class="proj__bar">
+                <span class="pdot pr"></span><span class="pdot py"></span><span class="pdot pg"></span>
+                <span class="proj__url">automacaobreno.vercel.app</span>
+              </div>
+              <div class="proj__viewport" style="background-image:url('https://s.wordpress.com/mshots/v1/https%3A%2F%2Fautomacaobreno.vercel.app?w=1280&h=800')">
+                <iframe class="proj__iframe" data-src="https://automacaobreno.vercel.app" title="Preview de Automação Breno" tabindex="-1" scrolling="no" loading="lazy"></iframe>
+                <button class="proj__zoom" data-live="https://automacaobreno.vercel.app" data-name="Automação Breno" aria-label="Ampliar Automação Breno">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="proj__info">
+              <h3>Automação Breno</h3>
+              <div class="proj__tags"><span>Automação</span><span>Serviço</span></div>
+              <div class="proj__links">
+                <a href="https://automacaobreno.vercel.app" target="_blank" rel="noopener" class="btn btn--sm btn--primary">Ver ao vivo
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                </a>
+                <button class="btn btn--sm btn--ghost proj__zoom2" data-live="https://automacaobreno.vercel.app" data-name="Automação Breno">Ampliar</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="proj reveal">
+          <div class="proj__card tilt" data-tilt>
+            <div class="proj__frame">
+              <div class="proj__bar">
+                <span class="pdot pr"></span><span class="pdot py"></span><span class="pdot pg"></span>
+                <span class="proj__url">casava-beta.vercel.app</span>
+              </div>
+              <div class="proj__viewport" style="background-image:url('https://s.wordpress.com/mshots/v1/https%3A%2F%2Fcasava-beta.vercel.app?w=1280&h=800')">
+                <iframe class="proj__iframe" data-src="https://casava-beta.vercel.app" title="Preview de Casava" tabindex="-1" scrolling="no" loading="lazy"></iframe>
+                <button class="proj__zoom" data-live="https://casava-beta.vercel.app" data-name="Casava" aria-label="Ampliar Casava">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="proj__info">
+              <h3>Casava</h3>
+              <div class="proj__tags"><span>Site</span><span>Web</span></div>
+              <div class="proj__links">
+                <a href="https://casava-beta.vercel.app" target="_blank" rel="noopener" class="btn btn--sm btn--primary">Ver ao vivo
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                </a>
+                <button class="btn btn--sm btn--ghost proj__zoom2" data-live="https://casava-beta.vercel.app" data-name="Casava">Ampliar</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="proj reveal">
+          <div class="proj__card tilt" data-tilt>
+            <div class="proj__frame">
+              <div class="proj__bar">
+                <span class="pdot pr"></span><span class="pdot py"></span><span class="pdot pg"></span>
+                <span class="proj__url">financeiro-sage-psi.vercel.app</span>
+              </div>
+              <div class="proj__viewport" style="background-image:url('https://s.wordpress.com/mshots/v1/https%3A%2F%2Ffinanceiro-sage-psi.vercel.app?w=1280&h=800')">
+                <iframe class="proj__iframe" data-src="https://financeiro-sage-psi.vercel.app" title="Preview de Financeiro" tabindex="-1" scrolling="no" loading="lazy"></iframe>
+                <button class="proj__zoom" data-live="https://financeiro-sage-psi.vercel.app" data-name="Financeiro" aria-label="Ampliar Financeiro">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="proj__info">
+              <h3>Financeiro</h3>
+              <div class="proj__tags"><span>Dashboard</span><span>Finanças</span></div>
+              <div class="proj__links">
+                <a href="https://financeiro-sage-psi.vercel.app" target="_blank" rel="noopener" class="btn btn--sm btn--primary">Ver ao vivo
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                </a>
+                <button class="btn btn--sm btn--ghost proj__zoom2" data-live="https://financeiro-sage-psi.vercel.app" data-name="Financeiro">Ampliar</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="proj reveal">
+          <div class="proj__card tilt" data-tilt>
+            <div class="proj__frame">
+              <div class="proj__bar">
+                <span class="pdot pr"></span><span class="pdot py"></span><span class="pdot pg"></span>
+                <span class="proj__url">jeitinhodelara.com.br</span>
+              </div>
+              <div class="proj__viewport" style="background-image:url('https://s.wordpress.com/mshots/v1/https%3A%2F%2Fjeitinhodelara.com.br?w=1280&h=800')">
+                <iframe class="proj__iframe" data-src="https://jeitinhodelara.com.br" title="Preview de Jeitinho de Lara" tabindex="-1" scrolling="no" loading="lazy"></iframe>
+                <button class="proj__zoom" data-live="https://jeitinhodelara.com.br" data-name="Jeitinho de Lara" aria-label="Ampliar Jeitinho de Lara">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="proj__info">
+              <h3>Jeitinho de Lara</h3>
+              <div class="proj__tags"><span>Loja</span><span>Marca</span></div>
+              <div class="proj__links">
+                <a href="https://jeitinhodelara.com.br" target="_blank" rel="noopener" class="btn btn--sm btn--primary">Ver ao vivo
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                </a>
+                <button class="btn btn--sm btn--ghost proj__zoom2" data-live="https://jeitinhodelara.com.br" data-name="Jeitinho de Lara">Ampliar</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="section" id="sobre">
+      <div class="container container--narrow">
+        <div class="sec-head reveal">
+          <span class="eyebrow">Sobre</span>
+          <h2 class="sec-title" data-chars>Um pouco sobre mim</h2>
+        </div>
+        <div class="about reveal">
+          <p>Sou <strong>Carlos Eduardo</strong>, desenvolvedor full-stack apaixonado por
+             transformar ideias em produtos digitais. Trabalho com criação de sites,
+             lojas online e sistemas, cuidando de tudo: design, código, performance e
+             publicação.</p>
+          <p>Já entreguei projetos para diferentes segmentos — de lojas e restaurantes a
+             turismo, finanças e automação. Meu foco é sempre o mesmo: entregar algo
+             <strong>rápido, bonito e que dá resultado</strong> para o cliente.</p>
+          <div class="about__stack">
+            <span>React</span><span>Next.js</span><span>Node</span><span>JavaScript</span>
+            <span>HTML</span><span>CSS</span><span>WordPress</span><span>UI/UX</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="section section--offer" id="contato">
+      <div class="container">
+        <div class="offer reveal">
+          <div class="offer__glow"></div>
+          <span class="eyebrow">Contato</span>
+          <h2 class="sec-title">Vamos criar seu próximo site?</h2>
+          <p class="offer__desc">Me chama que a gente tira sua ideia do papel. Respondo rápido!</p>
+          <div class="contact__links">
+            <a class="contact__btn" href="https://wa.me/5599999999999" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.3.3c-.2.2-.3.3-.1.6.2.3.9 1.4 1.9 2.3 1.3 1.1 2.3 1.5 2.6 1.6.3.1.5.1.6-.1l.8-1c.2-.2.4-.2.6-.1l1.9.9c.3.2.5.2.5.4.1.2.1.7-.1 1.3Z"/></svg>
+              WhatsApp
+            </a>
+            <a class="contact__btn" href="https://www.instagram.com/eduardo_devjr/" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.17.05 1.8.25 2.23.42.56.22.96.48 1.38.9.42.42.68.82.9 1.38.17.42.37 1.06.42 2.23.06 1.27.07 1.65.07 4.85s0 3.58-.07 4.85c-.05 1.17-.25 1.8-.42 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.17-1.06.37-2.23.42-1.27.06-1.65.07-4.85.07s-3.58 0-4.85-.07c-1.17-.05-1.8-.25-2.23-.42a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.17-.42-.37-1.06-.42-2.23C2.21 15.58 2.2 15.2 2.2 12s0-3.58.07-4.85c.05-1.17.25-1.8.42-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.17 1.06-.37 2.23-.42C8.42 2.21 8.8 2.2 12 2.2Zm0 3.2A6.6 6.6 0 1 0 18.6 12 6.6 6.6 0 0 0 12 5.4Zm0 10.9A4.3 4.3 0 1 1 16.3 12 4.3 4.3 0 0 1 12 16.3Zm6.85-11.2a1.54 1.54 0 1 1-1.54-1.54 1.54 1.54 0 0 1 1.54 1.54Z"/></svg>
+              Instagram
+            </a>
+            <a class="contact__btn" href="mailto:hogarspainshop@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              E-mail
+            </a>
+            <a class="contact__btn" href="#" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2A10 10 0 0 0 8.8 21.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.3-1.1.6-1.3-2.2-.300-4.5-1.1-4.5-4.9 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.8-2.3 4.6-4.5 4.9.3.3.6.9.6 1.8v2.7c0 .3.2.6.7.5A10 10 0 0 0 12 2Z"/></svg>
+              GitHub
+            </a>
+          </div>
+          <p class="offer__safe">Respondo em até 24h • orçamento sem compromisso</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand"><span class="brand__mark">&lt;/&gt;</span><span class="brand__text">CARLOS<span class="brand__accent">.</span>DEV</span></div>
+      <nav class="footer__social">
+        <a href="https://www.instagram.com/eduardo_devjr/" target="_blank" rel="noopener">Instagram</a>
+        <a href="mailto:hogarspainshop@gmail.com">E-mail</a>
+      </nav>
+      <p class="footer__copy">© <span id="year"></span> Carlos Eduardo — Desenvolvedor Full-Stack.</p>
+    </div>
+  </footer>
+
+  <!-- MODAL preview ao vivo -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__box" role="dialog" aria-modal="true" aria-label="Preview do projeto">
+      <div class="modal__bar">
+        <span class="pdot pr"></span><span class="pdot py"></span><span class="pdot pg"></span>
+        <span class="modal__url" id="modalUrl"></span>
+        <div class="modal__actions">
+          <a class="modal__open" id="modalOpen" href="#" target="_blank" rel="noopener" title="Abrir em nova aba">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </a>
+          <button class="modal__close" data-close aria-label="Fechar">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="modal__viewport"><iframe id="modalFrame" title="Preview ao vivo" src="about:blank"></iframe></div>
+    </div>
+  </div>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/animations.js" defer></script>
+</body>
+</html>
